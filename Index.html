@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurant Soumara - Cuisine raffinée dans une ambiance chaleureuse">
+    <title>Restaurant Soumara</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://placehold.co/50x50/FFFFFF/8B4513?text=S" alt="Logo Restaurant Soumara" class="d-inline-block align-text-top me-2">
+                Restaurant Soumara
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#gallery">Galerie</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title">À propos de nous</h2>
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <img src="https://placehold.co/600x400/F5DEB3/8B4513?text=Notre+Restaurant" alt="Intérieur du restaurant Soumara" class="img-fluid rounded">
+                </div>
+                <div class="col-md-6">
+                    <p class="lead">Le Restaurant Soumara vous accueille depuis sa création pour partager notre passion pour la gastronomie.</p>
+                    <p>Notre chef, formé auprès des plus grands, crée des plats raffinés à base de produits frais et locaux, revisitant les classiques avec une touche de modernité.</p>
+                    <p>Notre équipe attentionnée veille à ce que chaque moment passé chez nous soit une expérience mémorable.N'hésitez pas à revenir nous dire plus et préférer davantage de ce moment d'ensemble </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Notre univers</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Plat+Signature" alt="Notre plat signature, magret de canard aux fruits rouges" class="img-fluid rounded gallery-img">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Salade+Maison" alt="Salade fraîche aux noix et fromage de chèvre" class="img-fluid rounded gallery-img">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Dessert" alt="Délicieux fondant au chocolat et sa boule de glace" class="img-fluid rounded gallery-img">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Intérieur" alt="Vue de la salle du restaurant avec ses tables élégantes" class="img-fluid rounded gallery-img">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Terrasse" alt="Notre terrasse ombragée pour les déjeuners en plein air" class="img-fluid rounded gallery-img">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="https://placehold.co/400x300/F5DEB3/8B4513?text=Équipe" alt="Notre équipe de chefs souriants en cuisine" class="img-fluid rounded gallery-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Notre carte</h2>
+            
+            <ul class="nav nav-tabs justify-content-center mb-4" id="menuTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="entrees-tab" data-bs-toggle="tab" data-bs-target="#entrees" type="button" role="tab" aria-controls="entrees" aria-selected="true">Entrées</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="plats-tab" data-bs-toggle="tab" data-bs-target="#plats" type="button" role="tab" aria-controls="plats" aria-selected="false">Plats principaux</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="desserts-tab" data-bs-toggle="tab" data-bs-target="#desserts" type="button" role="tab" aria-controls="desserts" aria-selected="false">Desserts</button>
+                </li>
+            </ul>
+            
+            <div class="tab-content" id="menuTabsContent">
+                <div class="tab-pane fade show active" id="entrees" role="tabpanel" aria-labelledby="entrees-tab">
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Iri</h5>
+                                    <p class="card-text">Une sauce très riches dans le pays Mgambeye,precisement les deux logones.</p>
+                                    <p class="fw-bold text-primary">750FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Sauce longue</h5>
+                                    <p class="card-text">Sauche longue est le meilleur plat du Sud renversée pour vos alimentations.</p>
+                                    <p class="fw-bold text-primary">2500FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Douaklé</h5>
+                                    <p class="card-text">Une sauce préferéé dans le pays Moundang et le reste du mayo kebbi ouest..</p>
+                                    <p class="fw-bold text-primary">300FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+ 
+                    <div class="row">
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">les legumes</h5>
+                                    <p class="card-text">une préference de tous les Tchadiens.</p>
+                                    <p class="fw-bold text-primary">500FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Banda</h5>
+                                    <p class="card-text">La fièrté du lac Tchad. Nous avons en toute période le poisson frais et fumé. Venez très nombreux!</p>
+                                    <p class="fw-bold text-primary">2000FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-4 mb-4">
+                            <div class="card menu-card h-100">
+                                <div class="card-body">
+                                    <h5 class="card-title">Assiette de fromages</h5>
+                                    <p class="card-text">Sélection de fromages affinés, confiture de figues et pain aux noix.</p>
+                                    <p class="fw-bold text-primary">1500FCFA</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation Section -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title">Contact & Réservations</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4 mb-md-0">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 class="card-title h4">Nous trouver</h3>
+                            <address>
+                                <strong>Restaurant Soumara</strong><br>
+                                Avenue Negore<br>
+                                Rue de N'djamena/Tchad<br>
+                                <abbr title="Téléphone">Tél:</abbr> 63 89 98 36
+                            </address>
+                            
+                            <h4 class="h5 mt-4">Horaires</h4>
+                            <ul class="list-unstyled">
+                                <li>Lundi - Vendredi: 06h-12h00 / 14h-23h00</li>
+                                <li>Samedi: 18h-22h</li>
+                                <li>Dimanche: Fermé</li>
+                            </ul>
+                            
+                            <div class="mt-4">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.99144060821!2d2.291906376806231!3d48.85837007133256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e2964e34e2d%3A0x8ddca9ee380ef7e0!2sTour%20Eiffel!5e0!3m2!1sfr!2sfr!4v1690981217593!5m2!1sfr!2sfr" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" title="Localisation du Restaurant Soumara sur la carte"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card">
+                        <div class="card-body">
+                            <h3 id="reservation" class="card-title h4">Réserver une table</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="name" class="form-label">Nom complet</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="phone" class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="date" class="form-label">Date</label>
+                                        <input type="date" class="form-control" id="date" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="time" class="form-label">Heure</label>
+                                        <input type="time" class="form-control" id="time" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="guests" class="form-label">Nombre de personnes</label>
+                                    <select class="form-select" id="guests" required>
+                                        <option value="1">1 personne</option>
+                                        <option value="2" selected>2 personnes</option>
+                                        <option value="3">3 personnes</option>
+                                        <option value="4">4 personnes</option>
+                                        <option value="5">5 personnes</option>
+                                        <option value="6">6 personnes</option>
+                                        <option value="7">7 personnes ou plus</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message (optionnel)</label>
+                                    <textarea class="form-control" id="message" rows="3"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Réserver</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>Restaurant Soumara</h5>
+                    <p>Une expérience culinaire exceptionnelle depuis sa création.</p>
+                </div>
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <h5>Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#accueil" class="text-white">Accueil</a></li>
+                        <li><a href="#about" class="text-white">À propos</a></li>
+                        <li><a href="#menu" class="text-white">Menu</a></li>
+                        <li><a href="#contact" class="text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Suivez-nous</h5>
+                    <div>
+                        <a href="#" class="text-white me-2" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-2" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <p>&copy; 2023 Restaurant Soumara. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
